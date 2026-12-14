@@ -1,0 +1,293 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Basic page style */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  background: #2563eb;
+  color: white;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.header h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.header p {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+/* Main container */
+.container {
+  width: 84%;
+  margin: 30px auto;
+}
+
+/* Summary cards */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+/* Common card design */
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #1e3a8a;
+}
+
+.card h3 {
+  color: #475569;
+  font-size: 16px;
+}
+
+.card p {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+/* Buttons */
+button {
+  border: none;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.theme-btn {
+  background: #111827;
+}
+
+.theme-btn:hover {
+  background: #374151;
+}
+
+/* Progress bar */
+.progress-container {
+  width: 100%;
+  height: 18px;
+  background: #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: #22c55e;
+  transition: width 0.4s ease;
+}
+
+/* Search input */
+.search-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+/* Filter buttons */
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+/* Question list */
+.questions-list {
+  display: grid;
+  gap: 12px;
+}
+
+.question-item {
+  border: 1px solid #e2e8f0;
+  padding: 14px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.question-info h4 {
+  margin-bottom: 5px;
+}
+
+.question-info span {
+  font-size: 13px;
+  background: #e0ecff;
+  color: #1d4ed8;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+/* Input group */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+/* Notes textarea */
+textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  resize: vertical;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+/* Goal and note list */
+.list {
+  list-style: none;
+}
+
+.list li {
+  background: #f8fafc;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Small delete button */
+.delete-btn {
+  background: #ef4444;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* Completed goal */
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Dark mode */
+body.dark {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+body.dark .card {
+  background: #1e293b;
+}
+
+body.dark .card h2 {
+  color: #93c5fd;
+}
+
+body.dark .card h3 {
+  color: #cbd5e1;
+}
+
+body.dark .card p {
+  color: #60a5fa;
+}
+
+body.dark .question-item {
+  border-color: #334155;
+}
+
+body.dark input,
+body.dark textarea {
+  background: #0f172a;
+  color: white;
+  border-color: #334155;
+}
+
+body.dark .list li {
+  background: #0f172a;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 92%;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-buttons button {
+  flex: 1;
+}
+
+.input-group button {
+  width: 100%;
+}
+
+.question-item {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+  .header h1 {
+    font-size: 23px;
+  }
+}

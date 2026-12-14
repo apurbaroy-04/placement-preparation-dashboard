@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Placement Preparation Dashboard</title>
+
+  <!-- CSS file link -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header">
+    <div>
+      <h1>Placement Preparation Dashboard</h1>
+      <p>Track your DSA practice, study goals, notes, and motivation.</p>
+    </div>
+
+    <button id="themeToggle" class="theme-btn">Dark Mode</button>
+  </header>
+
+  <!-- Main Container -->
+  <main class="container">
+
+    <!-- Dashboard Summary Cards -->
+    <section class="summary-grid">
+      <div class="card">
+        <h3>Total Questions</h3>
+        <p id="totalQuestions">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Solved</h3>
+        <p id="solvedQuestions">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Pending</h3>
+        <p id="pendingQuestions">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Progress</h3>
+        <p id="progressPercent">0%</p>
+      </div>
+    </section>
+
+    <!-- Progress Bar -->
+    <section class="card">
+      <h2>Overall DSA Progress</h2>
+      <div class="progress-container">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+    </section>
+
+    <!-- Search and Filter -->
+    <section class="card">
+      <h2>DSA Question Tracker</h2>
+
+      <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search questions..." 
+        class="search-input"
+      />
+
+      <div class="filter-buttons">
+        <button data-filter="all">All</button>
+        <button data-filter="solved">Solved</button>
+        <button data-filter="unsolved">Unsolved</button>
+        <button data-filter="Easy">Easy</button>
+        <button data-filter="Medium">Medium</button>
+        <button data-filter="Hard">Hard</button>
+      </div>
+
+      <div id="questionsList" class="questions-list">
+        <!-- Questions will come from JavaScript -->
+      </div>
+    </section>
+
+    <!-- Study Goals -->
+    <section class="card">
+      <h2>Daily Study Goals</h2>
+
+      <div class="input-group">
+        <input 
+          type="text" 
+          id="goalInput" 
+          placeholder="Example: Solve 5 array questions"
+        />
+        <button id="addGoalBtn">Add Goal</button>
+      </div>
+
+      <ul id="goalsList" class="list"></ul>
+    </section>
+
+    <!-- Notes Section -->
+    <section class="card">
+      <h2>Quick Notes</h2>
+
+      <textarea 
+        id="noteInput" 
+        placeholder="Write your DSA notes here..."
+      ></textarea>
+
+      <button id="saveNoteBtn">Save Note</button>
+
+      <ul id="notesList" class="list"></ul>
+    </section>
+
+    <!-- Motivation API Section -->
+    <section class="card">
+      <h2>Daily Motivation</h2>
+
+      <p id="quoteText">Click the button to get motivation.</p>
+      <button id="newQuoteBtn">Get Quote</button>
+    </section>
+
+  </main>
+
+  <!-- JavaScript file link -->
+  <script src="script.js"></script>
+</body>
+</html>
